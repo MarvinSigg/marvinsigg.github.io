@@ -10,11 +10,12 @@
 - Bachelor of Science in Physics (Minor: Mathematics) at University of Zurich 2020 - 2024
 
 ## Academic output
-### Thesis
+### Theses
 - Master thesis in Mathematics: TBA (2027), advised by Dr. Luke Conners, supervised by Prof. Dr. Anna Beliakova
 - Bachelor thesis in Physics: Decomposition of the Hadronic Tensor up to Spin 2 (2024), advised and supervised by Prof. Dr. Adrian Signer
 
 ### Student seminars
+- Hopf Algebra Object in the Coloured Hecke Algebroid (MAT526 Seminar Introduction to Hopf Algebras and their Applications in Topology, UZH) (2026)
 - Solid tumor risks after high doses of ionizing radiation (PHY361 Physics Against Cancer, UZH) (2026) 
 - The 27 lines on the blown up projective plane (MAT507 Algebraic Geometry I, UZH) (2025)
 - Proving non-measurability of the Vitali sets in LEAN 4 (MAT012 Formalising Mathematics, UZH) (2025)
@@ -25,6 +26,7 @@
 - Spectral measures and Spectral Theorem (MAT818 Spectral theory and applications to Quantum Mechanics, UZH) (2024)
 
 ## Teaching activities
+- Teaching assistant for MAT151 Foundations of Mathematics 2 (Spring 2027) at UZH
 - Teaching assistant for MAT159 Foundations of Mathematics 1 (Autumn 2026) at UZH
 - Teaching assistant for Mathematics in Lean (Summer 2026) at Euler Circle
 - Teaching assistant for MAT153 Number Theory (Spring 2026) at UZH
