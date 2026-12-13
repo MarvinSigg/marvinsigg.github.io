@@ -4,6 +4,7 @@
 
 ## Student seminar papers
 The following works are highly derivative. I do not claim ownership of the material presented.
+- Hopf Algebra Object in the Coloured Hecke Algebroid (in review) (2026)
 - [The 27 lines on the blown up projective plane](/Talk_Cubic3.pdf) (2025)
 - [Physical Derivation of Index Theorem](/Talk_SpinGeometry.pdf) (2025)
 - [Geometry of the WKB method](/Talk_WKB.pdf) (2025)
